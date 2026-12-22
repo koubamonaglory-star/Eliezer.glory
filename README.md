@@ -1,4 +1,4 @@
- Gloire d’Eliezer KOUBAMONA
+ Gloire d’Eliezer KOUBAMONA - Portfolio 
 
 ### 🎬 Journaliste | Réalisateur audiovisuel | Photographe | Vidéaste | Graphiste | Technicien informatique
 
