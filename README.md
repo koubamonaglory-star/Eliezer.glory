@@ -1,4 +1,4 @@
-# 👋 Bonjour, je suis Gloire d’Eliezer KOUBAMONA
+ Gloire d’Eliezer KOUBAMONA
 
 ### 🎬 Journaliste | Réalisateur audiovisuel | Photographe | Vidéaste | Graphiste | Technicien informatique
 
